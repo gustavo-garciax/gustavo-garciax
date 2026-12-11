@@ -49,7 +49,7 @@ Meu objetivo é evoluir constantemente em na área de tecnologia, desenvolver pr
 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,claude code" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,claude" />
 </p>
 
 ---
