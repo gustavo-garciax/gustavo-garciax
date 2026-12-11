@@ -57,9 +57,8 @@ Meu objetivo é evoluir constantemente em na área de tecnologia, desenvolver pr
 ## 📚 Atualmente estudando
 
 ```text
-Java
+Python
   └── Orientação a Objetos
-       └── Spring Boot
             └── APIs REST
                  └── Bancos de Dados
                       └── Desenvolvimento Back-end
