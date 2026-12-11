@@ -15,11 +15,10 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Sou Gustavo Garcia, tenho 17 anos e sou estudante e desenvolvedor em formação.
+Olá! Sou Gustavo Garcia, tenho 17 anos, sou estudante e desenvolvedor em formação e atuo como desenvolvedor júnior na GWM Investments | BTG Pactual.
 
-Tenho conhecimentos em tecnologias de desenvolvimento Web, como **HTML, CSS, JavaScript, React e Node.js**. Atualmente, estou aprofundando meus estudos em **Java e Spring Boot**, com foco no desenvolvimento Back-end, APIs e bancos de dados.
-
-Meu objetivo é evoluir constantemente na área de tecnologia, desenvolver projetos cada vez mais completos e construir minha carreira como **Desenvolvedor de Software**.
+Tenho conhecimentos em tecnologias de desenvolvimento Web, como **HTML, CSS, JavaScript, React e Node.js**. Atualmente, estou com foco no meu trabalho, e no meus estudos em python minha meta futura é me aprofundar em java e spring boot.
+Meu objetivo é evoluir constantemente em na área de tecnologia, desenvolver projetos cada vez mais completos e construir minha carreira como **Desenvolvedor de Software**.
 
 ---
 
@@ -50,7 +49,7 @@ Meu objetivo é evoluir constantemente na área de tecnologia, desenvolver proje
 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,claude code" />
 </p>
 
 ---
