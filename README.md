@@ -37,7 +37,7 @@ Meu objetivo é evoluir constantemente na área de tecnologia, desenvolver proje
 ### Back-end
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs" />
 </p>
 
 ### Banco de Dados
