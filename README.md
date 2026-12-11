@@ -43,7 +43,7 @@ Meu objetivo é evoluir constantemente na área de tecnologia, desenvolver proje
 ### Banco de Dados
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mysql,supabase,docker" />
 </p>
 
 ### Ferramentas
